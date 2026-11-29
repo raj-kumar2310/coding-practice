@@ -4,16 +4,16 @@ class Solution {
         int unplace=0;
 
         for(int i:f){
-            int u=1;
+            boolean u=true;
             for(int j=0;j<n;j++){
                 if(i<=b[j]){
                     b[j]=0;
-                    u=0;
+                    u=false;
                     break;
                 }
             }
 
-            unplace+=u;
+            if(u)unplace++;
         }
 
         return unplace;
