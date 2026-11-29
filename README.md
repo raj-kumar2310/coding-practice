@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3255-find-the-power-of-k-size-subarrays-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/3255-find-the-power-of-k-size-subarrays-ii/) | Medium |
 | [3285-find-indices-of-stable-mountains](https://github.com/raj-kumar2310/coding-practice/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/raj-kumar2310/coding-practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3477-fruits-into-baskets-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/raj-kumar2310/coding-practice/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/raj-kumar2310/coding-practice/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/raj-kumar2310/coding-practice/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2540-minimum-common-value](https://github.com/raj-kumar2310/coding-practice/tree/main/2540-minimum-common-value/) | Easy |
+| [3477-fruits-into-baskets-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/raj-kumar2310/coding-practice/tree/main/0682-baseball-game/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raj-kumar2310/coding-practice/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/raj-kumar2310/coding-practice/tree/main/3360-stone-removal-game/) | Easy |
+| [3477-fruits-into-baskets-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -259,4 +262,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/raj-kumar2310/coding-practice/tree/main/0037-sudoku-solver/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/3477-fruits-into-baskets-ii/) | Easy |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 <!---LeetCode Topics End-->
