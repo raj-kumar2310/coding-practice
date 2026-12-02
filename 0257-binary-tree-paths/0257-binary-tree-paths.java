@@ -33,8 +33,8 @@ class Solution {
             ans.add(sb.toString());
 
             // System.out.println(ans);
-            
-            } else {
+
+        } else {
             sb.append("->");
             fun(n.left, ans, sb);
             fun(n.right, ans, sb);
