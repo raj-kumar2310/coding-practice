@@ -30,8 +30,8 @@ class Solution {
         fun(n.left);
 
         if(prev!=null){
-            int diff=Math.abs(prev - n.val);
-            min=Math.min(min,diff);
+            // int diff=Math.abs();
+            min=Math.min(min, n.val-prev);
         }
 
         prev=n.val;
