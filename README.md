@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/raj-kumar2310/coding-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/raj-kumar2310/coding-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -319,10 +322,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/raj-kumar2310/coding-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/raj-kumar2310/coding-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/raj-kumar2310/coding-practice/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 <!---LeetCode Topics End-->
