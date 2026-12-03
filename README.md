@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/raj-kumar2310/coding-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/raj-kumar2310/coding-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/raj-kumar2310/coding-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -333,4 +336,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 <!---LeetCode Topics End-->
