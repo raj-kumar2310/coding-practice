@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Design
 | Problem Name | Difficulty |
