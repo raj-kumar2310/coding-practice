@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/raj-kumar2310/coding-practice/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2090-k-radius-subarray-averages](https://github.com/raj-kumar2310/coding-practice/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [2256-minimum-average-difference](https://github.com/raj-kumar2310/coding-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/raj-kumar2310/coding-practice/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2540-minimum-common-value](https://github.com/raj-kumar2310/coding-practice/tree/main/2540-minimum-common-value/) | Easy |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/raj-kumar2310/coding-practice/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/raj-kumar2310/coding-practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/raj-kumar2310/coding-practice/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2256-minimum-average-difference](https://github.com/raj-kumar2310/coding-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/raj-kumar2310/coding-practice/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/raj-kumar2310/coding-practice/tree/master/2485-find-the-pivot-integer) |
 | [3364-minimum-positive-sum-subarray](https://github.com/raj-kumar2310/coding-practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
