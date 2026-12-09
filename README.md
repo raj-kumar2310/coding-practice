@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/raj-kumar2310/coding-practice/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/raj-kumar2310/coding-practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1652-defuse-the-bomb](https://github.com/raj-kumar2310/coding-practice/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1695-maximum-erasure-value](https://github.com/raj-kumar2310/coding-practice/tree/main/1695-maximum-erasure-value/) | Medium |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/raj-kumar2310/coding-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/raj-kumar2310/coding-practice/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/raj-kumar2310/coding-practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/raj-kumar2310/coding-practice/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2256-minimum-average-difference](https://github.com/raj-kumar2310/coding-practice/tree/main/2256-minimum-average-difference/) | Medium |
