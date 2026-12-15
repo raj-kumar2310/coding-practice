@@ -1,6 +1,13 @@
 class Solution {
     public String reversePrefix(String word, char ch) {
-        int i=word.indexOf(ch);
+        int i=-1;
+
+        for(int k=0;k<word.length();k++){
+            if(word.charAt(k)==ch){
+                i=k;
+                break;
+            }
+        }
         if(i==-1)return word;
 
 
