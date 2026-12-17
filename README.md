@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0938-range-sum-of-bst/) | Easy |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/raj-kumar2310/coding-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/raj-kumar2310/coding-practice/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/) | Easy |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/raj-kumar2310/coding-practice/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0938-range-sum-of-bst/) | Easy |
