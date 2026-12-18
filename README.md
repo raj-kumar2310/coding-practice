@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/raj-kumar2310/coding-practice/tree/main/0682-baseball-game/) | Easy |
 | [0860-lemonade-change](https://github.com/raj-kumar2310/coding-practice/tree/main/0860-lemonade-change/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/raj-kumar2310/coding-practice/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0682-baseball-game](https://github.com/raj-kumar2310/coding-practice/tree/main/0682-baseball-game/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/raj-kumar2310/coding-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
@@ -445,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -472,4 +477,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/raj-kumar2310/coding-practice/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 <!---LeetCode Topics End-->
