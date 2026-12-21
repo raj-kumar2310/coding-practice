@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/raj-kumar2310/coding-practice/tree/main/0682-baseball-game/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/raj-kumar2310/coding-practice/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0860-lemonade-change](https://github.com/raj-kumar2310/coding-practice/tree/main/0860-lemonade-change/) | Easy |
+| [0888-fair-candy-swap](https://github.com/raj-kumar2310/coding-practice/tree/main/0888-fair-candy-swap/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/raj-kumar2310/coding-practice/tree/main/1052-grumpy-bookstore-owner/) | Medium |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/0047-permutations-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/raj-kumar2310/coding-practice/tree/main/0242-valid-anagram/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0888-fair-candy-swap](https://github.com/raj-kumar2310/coding-practice/tree/main/0888-fair-candy-swap/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/raj-kumar2310/coding-practice/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2094-finding-3-digit-even-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/raj-kumar2310/coding-practice/tree/main/0242-valid-anagram/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0859-buddy-strings](https://github.com/raj-kumar2310/coding-practice/tree/main/0859-buddy-strings/) | Easy |
+| [0888-fair-candy-swap](https://github.com/raj-kumar2310/coding-practice/tree/main/0888-fair-candy-swap/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/raj-kumar2310/coding-practice/tree/main/1297-maximum-number-of-occurrences-of-a-substring/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/raj-kumar2310/coding-practice/tree/main/1695-maximum-erasure-value/) | Medium |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/raj-kumar2310/coding-practice/tree/main/0035-search-insert-position/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/raj-kumar2310/coding-practice/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0888-fair-candy-swap](https://github.com/raj-kumar2310/coding-practice/tree/main/0888-fair-candy-swap/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/raj-kumar2310/coding-practice/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2540-minimum-common-value](https://github.com/raj-kumar2310/coding-practice/tree/main/2540-minimum-common-value/) | Easy |
