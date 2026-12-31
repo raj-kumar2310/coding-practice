@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raj-kumar2310/coding-practice/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/raj-kumar2310/coding-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/raj-kumar2310/coding-practice/tree/main/0821-shortest-distance-to-a-character/) | Easy |
+| [0986-interval-list-intersections](https://github.com/raj-kumar2310/coding-practice/tree/main/0986-interval-list-intersections/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/raj-kumar2310/coding-practice/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/raj-kumar2310/coding-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/raj-kumar2310/coding-practice/tree/main/0860-lemonade-change/) | Easy |
 | [0888-fair-candy-swap](https://github.com/raj-kumar2310/coding-practice/tree/main/0888-fair-candy-swap/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/raj-kumar2310/coding-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0986-interval-list-intersections](https://github.com/raj-kumar2310/coding-practice/tree/main/0986-interval-list-intersections/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/raj-kumar2310/coding-practice/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/raj-kumar2310/coding-practice/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -525,4 +527,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/raj-kumar2310/coding-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0986-interval-list-intersections](https://github.com/raj-kumar2310/coding-practice/tree/main/0986-interval-list-intersections/) | Medium |
 <!---LeetCode Topics End-->
