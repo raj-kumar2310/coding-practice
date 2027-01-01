@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/raj-kumar2310/coding-practice/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raj-kumar2310/coding-practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/raj-kumar2310/coding-practice/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0278-first-bad-version](https://github.com/raj-kumar2310/coding-practice/tree/main/0278-first-bad-version/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/raj-kumar2310/coding-practice/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0888-fair-candy-swap](https://github.com/raj-kumar2310/coding-practice/tree/main/0888-fair-candy-swap/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raj-kumar2310/coding-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -535,4 +536,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/raj-kumar2310/coding-practice/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/raj-kumar2310/coding-practice/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
